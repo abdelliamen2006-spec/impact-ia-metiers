@@ -1,0 +1,456 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f4;
+    color: #26352e;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-metier {
+    background-color: #174b3e;
+    color: #ffffff;
+    min-height: 270px;
+    padding: 45px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenu-entete-metier {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre-metier {
+    color: #ffffff;
+    font-size: 34px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.sous-titre-metier {
+    color: #dcefe5;
+    font-size: 17px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.menu-metier {
+    background-color: #e4f1e9;
+    padding: 18px 20px;
+    border-bottom: 2px solid #c5e6d4;
+}
+
+.liste-menu-metier {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.element-menu-metier {
+    margin: 8px 10px;
+}
+
+.lien-menu-metier {
+    display: block;
+    padding: 12px 20px;
+    color: #174b3e;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #ffffff;
+    border: 1px solid #c5e6d4;
+    border-radius: 6px;
+}
+
+.menu-metier .element-menu-metier .lien-menu-metier:hover {
+    background-color: #174b3e;
+    color: #ffffff;
+}
+.section-presentation-metier,
+.section-liste-metiers,
+.section-competences-metier {
+    width: 90%;
+    margin: 35px auto;
+    padding: 30px 0;
+    background-color: #ffffff;
+    border: 1px solid #d8e7dc;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px #d8e7dc;
+}
+
+.titre-section-metier {
+    color: #174b3e;
+    text-align: center;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.contenu-presentation-metier {
+    width: 96%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.article-technologie {
+    width: 44%;
+    margin: 1%;
+    padding: 1%;
+    background-color: #eaf4ed;
+    border: 1px solid #c5e6d4;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px #d8e7dc;
+}
+
+.titre-article-metier {
+    color: #174b3e;
+    text-align: center;
+    font-size: 19px;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.texte-technologie {
+    color: #3d5148;
+    font-size: 15px;
+    text-align: justify;
+}
+.contenu-liste-metiers .liste-metiers {
+    width: 94%;
+    margin: auto;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.section-liste-metiers .element-metier {
+    width: 27%;
+    margin: 1%;
+    padding: 1%;
+    background-color: #eaf4ed;
+    border: 1px solid #c5e6d4;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px #d8e7dc;
+}
+
+.titre-metier-liste {
+    color: #174b3e;
+    text-align: center;
+    font-size: 19px;
+    min-height: 50px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.technologies-metier {
+    color: #174b3e;
+    background-color: #dcefe5;
+    border-left: 4px solid #4c9b75;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 90px;
+}
+
+.description-metier {
+    color: #3d5148;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.contenu-competences-metier .liste-competences-metier {
+    width: 94%;
+    margin: auto;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.section-competences-metier .element-competence {
+    width: 44%;
+    margin: 1%;
+    padding: 1.5%;
+    background-color: #eaf4ed;
+    border: 1px solid #c5e6d4;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px #d8e7dc;
+}
+
+.titre-competence {
+    color: #174b3e;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.description-competence {
+    color: #3d5148;
+    font-size: 14px;
+    text-align: justify;
+}
+.video-metier {
+    width: 90%;
+    margin: 35px auto;
+    padding: 30px 0;
+    background-color: #ffffff;
+    border: 1px solid #d8e7dc;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px #d8e7dc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre-video {
+    color: #174b3e;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.texte-video {
+    color: #3d5148;
+    font-size: 15px;
+    text-align: center;
+    margin: 0 15px 20px;
+}
+
+.conteneur-video {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteneur-video iframe {
+    width: 80%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #c5e6d4;
+    border-radius: 8px;
+}
+
+.lien-video a {
+    display: block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    color: #174b3e;
+    border: 1px solid #c5e6d4;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lien-video a:hover {
+    background-color: #174b3e;
+    color: #ffffff;
+}
+
+.footer-metier {
+    background-color: #174b3e;
+    color: #ffffff;
+    padding: 35px 20px 20px;
+    border-top: 5px solid #c5e6d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenu-footer-metier {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre-footer-metier {
+    color: #ffffff;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.texte-footer-metier {
+    color: #dcefe5;
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.liste-liens-metier {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 22px;
+    padding: 0;
+}
+
+.element-lien-metier {
+    margin: 6px 12px;
+}
+
+.lien-externe-metier {
+    display: block;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    color: #174b3e;
+    border: 1px solid #c5e6d4;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lien-externe-metier:hover {
+    background-color: #e4f1e9;
+    color: #174b3e;
+}
+
+.copyright-metier {
+    width: 100%;
+    border-top: 1px solid #6b9385;
+    padding-top: 17px;
+    color: #dcefe5;
+    font-size: 13px;
+    margin: 0;
+}
+@media screen and (max-width: 900px) {
+
+    .section-liste-metiers .element-metier {
+        width: 42%;
+        margin: 1%;
+        padding: 2%;
+    }
+
+    .section-competences-metier .element-competence {
+        width: 42%;
+        margin: 1%;
+        padding: 2%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .header-metier {
+        min-height: 230px;
+        padding: 30px 15px;
+    }
+
+    .titre-metier {
+        font-size: 27px;
+    }
+
+    .sous-titre-metier {
+        font-size: 15px;
+    }
+
+    .menu-metier {
+        padding: 12px;
+    }
+
+    .liste-menu-metier {
+        flex-direction: column;
+    }
+
+    .element-menu-metier {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .lien-menu-metier {
+        text-align: center;
+    }
+
+    .section-presentation-metier,
+    .section-liste-metiers,
+    .section-competences-metier,
+    .video-metier {
+        width: 95%;
+        padding: 22px 0;
+    }
+
+    .article-technologie {
+        width: 92%;
+        margin: 2%;
+        padding: 2%;
+    }
+
+    .section-liste-metiers .element-metier {
+        width: 92%;
+        margin: 2%;
+        padding: 2%;
+    }
+
+    .section-competences-metier .element-competence {
+        width: 92%;
+        margin: 2%;
+        padding: 2%;
+    }
+
+    .titre-section-metier {
+        font-size: 22px;
+    }
+
+    .titre-article-metier,
+    .titre-metier-liste {
+        font-size: 17px;
+    }
+
+    .conteneur-video iframe {
+        width: 94%;
+        height: 230px;
+    }
+
+    .titre-video {
+        font-size: 20px;
+    }
+
+    .liste-liens-metier {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .element-lien-metier {
+        width: 90%;
+        margin: 6px 0;
+    }
+
+    .lien-externe-metier {
+        text-align: center;
+    }
+
+}

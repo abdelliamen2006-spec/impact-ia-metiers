@@ -1,0 +1,373 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f4;
+    color: #26352e;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-container {
+    background-color: #174b3e;
+    background-image: linear-gradient(rgba(15, 55, 45, 0.65), rgba(15, 55, 45, 0.65)), url("Ai.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+    min-height: 360px;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-contenu {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre-principal {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.sous-titre {
+    color: #dcefe5;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.menu-navigation {
+    background-color: #e4f1e9;
+    padding: 18px 20px;
+    border-bottom: 2px solid #c5e6d4;
+}
+
+.liste-navigation {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.element-navigation {
+    margin: 8px 12px;
+}
+
+.menu-navigation .element-navigation a {
+    display: block;
+    padding: 12px 20px;
+    color: #174b3e;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #ffffff;
+    border: 1px solid #c5e6d4;
+}
+
+.menu-navigation .element-navigation a:hover {
+    background-color: #174b3e;
+    color: #ffffff;
+}
+
+#contenu-principal {
+    width: 90%;
+    margin: auto;
+}
+
+.section-presentation {
+    background-color: #ffffff;
+    border: 1px solid #d8e7dc;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    padding: 30px 25px;
+}
+
+.titre-section {
+    color: #174b3e;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.contenu-presentation {
+    width: 100%;
+}
+
+.section-presentation .texte-presentation {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 28px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.articles-presentation {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+}
+
+#presentation .articles-presentation .article-ia {
+    width: 28%;
+    margin: 1%;
+    padding: 1%;
+    background-color: #eaf4ed;
+    border: 1px solid #c5e6d4;
+}
+
+.titre-article {
+    color: #174b3e;
+    text-align: center;
+    font-size: 20px;
+    height: 55px;
+    margin-top: 0;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-article {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #c5e6d4;
+}
+
+.texte-article {
+    color: #3d5148;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.section-categories {
+    background-color: #ffffff;
+    border: 1px solid #d8e7dc;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    padding: 30px 25px;
+}
+
+.contenu-tableau {
+    width: 100%;
+    margin: auto;
+}
+
+#tableau-metiers {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 15px;
+}
+
+#tableau-metiers caption {
+    color: #174b3e;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+#tableau-metiers th,
+#tableau-metiers td {
+    border: 1px solid #c5e6d4;
+    padding: 16px;
+}
+
+#tableau-metiers th {
+    text-align: center;
+}
+
+#tableau-metiers td {
+    text-align: left;
+}
+
+.ligne-entete {
+    background-color: #174b3e;
+}
+
+.cellule-entete {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.cellule-categorie {
+    color: #3d5148;
+    font-size: 15px;
+}
+
+.ligne-categorie:hover {
+    background-color: #e4f1e9;
+}
+
+.lien-categorie {
+    display: block;
+    padding: 10px 14px;
+    background-color: #174b3e;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lien-categorie:hover {
+    background-color: #0f392f;
+}
+
+.footer-container {
+    background-color: #174b3e;
+    color: #ffffff;
+    padding: 35px 20px 20px;
+    border-top: 5px solid #c5e6d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenu-footer {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titre-footer {
+    color: #ffffff;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.texte-footer {
+    color: #dcefe5;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.liste-liens {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 22px;
+    padding: 0;
+}
+
+.element-lien {
+    margin: 6px 12px;
+}
+
+.lien-externe {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lien-externe:hover {
+    color: #c5e6d4;
+    text-decoration: underline;
+}
+
+.copyright {
+    width: 100%;
+    border-top: 1px solid #6b9385;
+    padding-top: 17px;
+    color: #dcefe5;
+    font-size: 13px;
+    margin: 0;
+}
+
+@media screen and (max-width: 900px) {
+
+    #presentation .articles-presentation .article-ia {
+        width: 44%;
+        margin: 1%;
+        padding: 1%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .header-container {
+        min-height: 300px;
+        padding: 35px 15px;
+    }
+
+    .titre-principal {
+        font-size: 28px;
+    }
+
+    .sous-titre {
+        font-size: 16px;
+    }
+
+    #contenu-principal {
+        width: 95%;
+    }
+
+    .section-presentation,
+    .section-categories {
+        padding: 22px 14px;
+    }
+
+    #presentation .articles-presentation .article-ia {
+        width: 94%;
+        margin: 2% 0;
+        padding: 2%;
+    }
+
+    .image-article {
+        height: 200px;
+    }
+
+    .liste-navigation {
+        flex-direction: column;
+    }
+
+    .element-navigation {
+        width: 100%;
+        margin: 6px 0;
+        text-align: center;
+    }
+
+    #tableau-metiers th,
+    #tableau-metiers td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .lien-categorie {
+        padding: 8px 5px;
+        font-size: 12px;
+    }
+
+    .liste-liens {
+        flex-direction: column;
+    }
+
+    .element-lien {
+        margin: 8px 0;
+    }
+
+}
